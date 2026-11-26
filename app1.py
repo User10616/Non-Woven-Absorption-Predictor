@@ -280,8 +280,8 @@ with tab_cmp:
         best = view['Test RMSE'].idxmin()
         st.markdown(f"**{LABELS[t]}** · best model: **{best}**")
         a, b = st.columns([3, 2])
-        a.dataframe(view.style.format("{:.4f}").highlight_min(subset=['Test RMSE', 'Test MAE'], color='#d6eddc')
-                    .highlight_max(subset=['Test R²'], color='#d6eddc'), width="stretch")
+        a.dataframe(view.style.format("{:.4f}").highlight_min(subset=['Test RMSE', 'Test MAE'], color='#2e7d4f')
+                    .highlight_max(subset=['Test R²'], color='#2e7d4f'), width="stretch")
         b.bar_chart(view['Test R²'])
 
 with tab_curves:
